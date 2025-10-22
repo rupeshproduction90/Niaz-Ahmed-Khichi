@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monetization & Creator Services | Niaz Ahmed Khichi</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Font Awesome Icons for professional service presentation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /* Custom font and base styling */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Dark background for premium feel */
+            color: #e5e7eb;
+        }
+        /* Custom styling for the primary accent color */
+        .accent-color {
+            color: #fca311; /* Gold/Orange accent */
+        }
+        .accent-bg {
+            background-color: #fca311;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -2px rgba(0, 0, 0, 0.5);
+        }
+        /* Style for the review loading state */
+        .review-skeleton {
+            height: 120px;
+            background-color: #1f2937;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Header & Contact Bar -->
+    <header class="accent-bg p-4 shadow-xl">
+        <div class="container mx-auto flex flex-col sm:flex-row justify-between items-center text-gray-900">
+            <h1 class="text-3xl font-extrabold mb-2 sm:mb-0 text-white">
+                <span class="accent-color text-4xl">💫</span> Niaz Ahmed Khichi
+            </h1>
+            <div class="flex space-x-4 items-center text-sm font-semibold">
+                <a href="mailto:niazahmedkhichi@gmail.com" class="hover:text-white transition duration-300 flex items-center">
+                    <i class="fas fa-envelope mr-1"></i> Email
+                </a>
+                <a href="https://wa.me/923416903831" class="hover:text-white transition duration-300 flex items-center">
+                    <i class="fab fa-whatsapp mr-1"></i> WhatsApp
+                </a>
+                <a href="https://www.facebook.com/share/14JQi7KFqvu/" target="_blank" class="hover:text-white transition duration-300 flex items-center">
+                    <i class="fab fa-facebook mr-1"></i> Facebook
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="text-center py-16 px-4 bg-gray-900 border-b border-gray-700">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">Your Partner in Digital Growth & Monetization</h2>
+        <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+            Providing high-quality, verified services for YouTube, AdSense, and TikTok creators across the globe.
+        </p>
+    </section>
+
+    <!-- Services Grid Section -->
+    <section class="container mx-auto py-12 px-4">
+        <h3 class="text-3xl font-bold text-center mb-10 accent-color">Our Specialized Services</h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Card 1: Organic Monetized Channel -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-chart-line text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">Organic Monetized Channel</h4>
+                <p class="text-gray-400">Channels pre-approved for the YouTube Partner Program (YPP) with authentic growth metrics. Ready to earn instantly.</p>
+            </div>
+
+            <!-- Card 2: Fresh Monetize Channels -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-star text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">Fresh Monetize Channels</h4>
+                <p class="text-gray-400">Acquire brand new, fully monetized channels to kickstart your content creation journey without the wait time.</p>
+            </div>
+
+            <!-- Card 3: Non Drop Subscribers -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-user-check text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">👁️‍🗨️ Non Drop Subscribers</h4>
+                <p class="text-gray-400">Guaranteed, stable subscriber count that resists YouTube's algorithm filtering, ensuring long-term channel integrity.</p>
+            </div>
+
+            <!-- Card 4: Copyright Watch Time Service -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-clock text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">🕗 Copyright Watch Time Service</h4>
+                <p class="text-gray-400">Achieve the necessary watch hours (4000) for YPP application quickly and reliably while maintaining content safety standards.</p>
+            </div>
+
+            <!-- Card 5: Removed Channel Recovery -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-undo-alt text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">📝 Removed Channel Recovery</h4>
+                <p class="text-gray-400">Professional assistance for appealing channel terminations and policy strikes to recover your valuable account.</p>
+            </div>
+
+            <!-- Card 6: Reused Appeal Video Service -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-video text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">📺 Reused Appeal Video Service</h4>
+                <p class="text-gray-400">Specialized video creation and strategy to successfully appeal demonetization due to Reused Content policies.</p>
+            </div>
+
+            <!-- Card 7: Pak Approved Code Mail Adsense -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-address-card text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">🇵🇰 Pak Approved Code Mail Adsense</h4>
+                <p class="text-gray-400">Fully verified Google AdSense accounts with confirmed addresses in Pakistan, ready for payment processing.</p>
+            </div>
+
+            <!-- Card 8: UK Approved Adsense -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-globe-europe text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">🇬🇧 UK Approved Adsense</h4>
+                <p class="text-gray-400">Verified Google AdSense accounts linked to the UK region for international payment and tax compliance.</p>
+            </div>
+
+            <!-- Card 9: Pin Verify Adsense -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-map-pin text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">📌 Pin Verify Adsense</h4>
+                <p class="text-gray-400">Complete the critical PIN verification step required by Google AdSense to unlock your channel's payouts.</p>
+            </div>
+
+            <!-- Card 10: TikTok Monetize Account -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fab fa-tiktok text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">🇺🇲 TikTok Monetize Account</h4>
+                <p class="text-gray-400">Access to TikTok accounts pre-qualified for monetization programs, particularly those in the US market.</p>
+            </div>
+
+            <!-- Card 11: OTP WhatsApp Verification -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-mobile-alt text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">🔒 OTP WhatsApp Verification</h4>
+                <p class="text-gray-400">Secure and reliable One-Time Password (OTP) verification services via WhatsApp for various platform registrations.</p>
+            </div>
+
+            <!-- Card 12: OTP YouTube Verification -->
+            <div class="bg-gray-800 p-6 rounded-xl card-shadow hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                <i class="fas fa-key text-3xl accent-color mb-3"></i>
+                <h4 class="text-xl font-semibold mb-2">🗝️ OTP YouTube Verification</h4>
+                <p class="text-gray-400">Complete phone verification for your YouTube channel to unlock premium features like custom thumbnails and longer videos.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="container mx-auto py-12 px-4 border-t border-gray-700">
+        <h3 class="text-3xl font-bold text-center mb-10 accent-color">Customer Reviews</h3>
+
+        <!-- Display Reviews -->
+        <div id="reviews-container" class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+            <!-- Reviews will be loaded here by JavaScript -->
+            <!-- Placeholder for loading -->
+            <div class="review-skeleton rounded-xl p-4"></div>
+            <div class="review-skeleton rounded-xl p-4 hidden md:block"></div>
+        </div>
+        
+        <!-- Review Submission Form -->
+        <div class="max-w-xl mx-auto bg-gray-800 p-8 rounded-xl card-shadow">
+            <h4 class="text-2xl font-bold mb-4 text-white">Share Your Experience</h4>
+            
+            <form id="review-form">
+                <div id="auth-status" class="mb-4 text-sm text-center p-2 rounded-lg bg-red-800 text-white" style="display: none;">
+                    <!-- Authentication status message will appear here -->
+                </div>
+
+                <div class="mb-4">
+                    <label for="name" class="block text-sm font-medium text-gray-400">Your Name:</label>
+                    <input type="text" id="name" name="name" required class="mt-1 block w-full p-3 rounded-lg bg-gray-700 border-gray-600 text-white focus:ring-accent-color focus:border-accent-color" placeholder="e.g., Ali Khan">
+                </div>
+
+                <div class="mb-4">
+                    <label for="review" class="block text-sm font-medium text-gray-400">Your Review:</label>
+                    <textarea id="review" name="review" rows="4" required class="mt-1 block w-full p-3 rounded-lg bg-gray-700 border-gray-600 text-white focus:ring-accent-color focus:border-accent-color" placeholder="e.g., 'Service was fast and reliable.'"></textarea>
+                </div>
+
+                <button type="submit" id="submit-btn" class="accent-bg text-gray-900 font-bold py-3 px-6 rounded-full text-lg hover:bg-yellow-500 transition duration-300 transform hover:scale-105 w-full">
+                    Submit Review
+                </button>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- Call to Action -->
+    <section class="bg-gray-900 py-12 px-4 text-center border-t border-gray-700">
+        <h3 class="text-3xl font-bold mb-4">Ready to Grow Your Digital Income?</h3>
+        <p class="text-xl text-gray-400 mb-6">Contact us today to discuss your specific needs and pricing.</p>
+        <a href="https://wa.me/923416903831" class="accent-bg text-gray-900 font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-500 transition duration-300 transform hover:scale-105 inline-flex items-center shadow-lg">
+            <i class="fab fa-whatsapp mr-2 text-2xl"></i> Contact via WhatsApp Now
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 p-6 text-center text-gray-500 text-sm border-t border-gray-700">
+        <p>&copy; 2025 Niaz Ahmed Khichi. All Rights Reserved. | Dedicated to empowering digital creators.</p>
+        <p class="text-xs mt-2">App ID: <span id="app-id-display">Loading...</span> | User ID: <span id="user-id-display">Authenticating...</span></p>
+    </footer>
+
+
+    <!-- Firebase/JavaScript Logic -->
+    <script type="module">
+        // Firebase Imports
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, onSnapshot, query, serverTimestamp, setLogLevel } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Global Firebase and App variables
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+        const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+
+        let db, auth;
+        let userId = null;
+        let isAuthReady = false;
+
+        // UI elements
+        const reviewsContainer = document.getElementById('reviews-container');
+        const reviewForm = document.getElementById('review-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const authStatus = document.getElementById('auth-status');
+        const appIdDisplay = document.getElementById('app-id-display');
+        const userIdDisplay = document.getElementById('user-id-display');
+        
+        // Log the App ID for debugging
+        appIdDisplay.textContent = appId;
+        
+        // Firestore path for public reviews
+        const REVIEWS_COLLECTION_PATH = `/artifacts/${appId}/public/data/reviews`;
+        
+        /**
+         * Initializes Firebase and authenticates the user.
+         */
+        async function initFirebase() {
+            try {
+                if (!firebaseConfig) {
+                    console.error("Firebase config is missing.");
+                    authStatus.textContent = "Error: Firebase configuration missing.";
+                    return;
+                }
+                
+                // Set debug logging for Firestore
+                setLogLevel('debug');
+
+                const app = initializeApp(firebaseConfig);
+                db = getFirestore(app);
+                auth = getAuth(app);
+                
+                // --- Authentication ---
+                onAuthStateChanged(auth, async (user) => {
+                    if (user) {
+                        userId = user.uid;
+                        userIdDisplay.textContent = userId;
+                        isAuthReady = true;
+                        authStatus.style.display = 'none'; // Hide status on success
+                        console.log("User authenticated successfully:", userId);
+                        
+                        // Once authenticated, load the reviews
+                        loadReviews();
+
+                    } else {
+                        // Attempt to sign in with custom token or anonymously
+                        if (initialAuthToken) {
+                            await signInWithCustomToken(auth, initialAuthToken);
+                        } else {
+                            await signInAnonymously(auth);
+                        }
+                    }
+                });
+
+            } catch (error) {
+                console.error("Error initializing Firebase or signing in:", error);
+                userIdDisplay.textContent = "Authentication Failed";
+                authStatus.textContent = "Error: Authentication failed. Please refresh.";
+                authStatus.style.display = 'block';
+            }
+        }
+
+        /**
+         * Fetches and displays reviews in real-time using onSnapshot.
+         */
+        function loadReviews() {
+            if (!db || !isAuthReady) {
+                console.warn("Database not ready or not authenticated. Cannot load reviews.");
+                return;
+            }
+
+            try {
+                const reviewsRef = collection(db, REVIEWS_COLLECTION_PATH);
+                
+                // Create a query for the reviews collection
+                const q = query(reviewsRef); 
+
+                // Set up the real-time listener
+                onSnapshot(q, (snapshot) => {
+                    const reviews = [];
+                    snapshot.forEach((doc) => {
+                        reviews.push({ id: doc.id, ...doc.data() });
+                    });
+                    
+                    // Client-side sorting by timestamp (newest first)
+                    // We must sort client-side because of the platform's restrictions on orderBy
+                    reviews.sort((a, b) => {
+                        const timeA = a.timestamp?.toMillis ? a.timestamp.toMillis() : 0;
+                        const timeB = b.timestamp?.toMillis ? b.timestamp.toMillis() : 0;
+                        return timeB - timeA;
+                    });
+                    
+                    renderReviews(reviews);
+                }, (error) => {
+                    console.error("Error getting real-time reviews:", error);
+                    authStatus.textContent = "Error loading reviews. Check console for details.";
+                    authStatus.style.display = 'block';
+                    renderReviews([]); // Clear any previous reviews on error
+                });
+
+            } catch (e) {
+                console.error("Failed to set up reviews listener:", e);
+            }
+        }
+        
+        /**
+         * Renders the list of reviews to the UI.
+         * @param {Array<Object>} reviews - The list of review objects.
+         */
+        function renderReviews(reviews) {
+            reviewsContainer.innerHTML = ''; // Clear existing content
+            
+            if (reviews.length === 0) {
+                reviewsContainer.innerHTML = `
+                    <p class="col-span-1 md:col-span-2 text-center text-gray-500 py-8">
+                        No reviews yet. Be the first one to share your feedback!
+                    </p>
+                `;
+                return;
+            }
+
+            reviews.forEach(review => {
+                const reviewDate = review.timestamp?.toDate ? review.timestamp.toDate() : new Date();
+                const formattedDate = reviewDate.toLocaleDateString('en-US', {
+                    year: 'numeric', month: 'short', day: 'numeric'
+                });
+                
+                const reviewElement = document.createElement('div');
+                reviewElement.className = 'bg-gray-800 p-6 rounded-xl border border-gray-700 card-shadow';
+                reviewElement.innerHTML = `
+                    <div class="flex items-center justify-between mb-3">
+                        <p class="text-lg font-semibold accent-color">${review.name}</p>
+                        <p class="text-xs text-gray-500">${formattedDate}</p>
+                    </div>
+                    <p class="text-gray-300 italic mb-3">"${review.text}"</p>
+                    <p class="text-sm text-gray-500">Service: ${review.service || 'General'}</p>
+                `;
+                reviewsContainer.appendChild(reviewElement);
+            });
+        }
+        
+        /**
+         * Handles the submission of a new review to Firestore.
+         */
+        reviewForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            if (!isAuthReady) {
+                authStatus.textContent = "Please wait, authentication is still in progress...";
+                authStatus.style.display = 'block';
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Submitting...';
+            
+            const name = document.getElementById('name').value.trim();
+            const text = document.getElementById('review').value.trim();
+            
+            if (name === "" || text === "") {
+                authStatus.textContent = "Name and Review cannot be empty.";
+                authStatus.style.display = 'block';
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Submit Review';
+                return;
+            }
+            
+            try {
+                // Prepare the document data
+                const newReview = {
+                    name: name,
+                    text: text,
+                    service: 'General/Monetization',
+                    userId: userId,
+                    timestamp: serverTimestamp() // Use Firestore's server timestamp
+                };
+
+                // Add document to the public collection
+                await addDoc(collection(db, REVIEWS_COLLECTION_PATH), newReview);
+                
+                // Success feedback and form reset
+                reviewForm.reset();
+                authStatus.textContent = "Review Submitted Successfully!";
+                authStatus.style.backgroundColor = '#10b981'; // Green for success
+                authStatus.style.display = 'block';
+                setTimeout(() => authStatus.style.display = 'none', 5000);
+
+            } catch (error) {
+                console.error("Error adding document:", error);
+                authStatus.textContent = `Error submitting review: ${error.message}`;
+                authStatus.style.backgroundColor = '#dc2626'; // Red for error
+                authStatus.style.display = 'block';
+
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Submit Review';
+            }
+        });
+        
+        // Initialize Firebase on window load
+        window.addEventListener('load', initFirebase);
+
+    </script>
+</body>
+</html>
+
